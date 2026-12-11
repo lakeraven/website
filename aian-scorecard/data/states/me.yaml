@@ -47,3 +47,9 @@ components:
     url: https://www.maine.gov/dhhs/oms/providers/provider-bulletins/2027-mainecare-eligibility-changes-information-resources-and-partner-briefing-2026-08-21
     read: '2026-11-18'
 history: []
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "Maine intends to opt into the newly announced Optional Hold Harmless Period"
+  url: "https://www.maine.gov/dhhs/health-care-assistance/work/FAQ"
+  read: '2026-12-11'

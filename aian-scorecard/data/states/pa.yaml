@@ -67,3 +67,9 @@ history:
     to: "F"
     change: "We now round down when a state's wording is unclear. \"Some adults\" renew every six months doesn't clearly include American Indians and Alaska Natives, so 12-month renewals now count as not published instead of a contradiction."
     url: https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/medicaid/hr1-related/faq-medicaid-changes-hr1.pdf
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "Pennsylvania will opt in to a hold harmless period offered by the federal government"
+  url: "https://www.pa.gov/agencies/dhs/newsroom/shapiro-admin-opt-in-to-six-month-hold-harmless-to-help-medicaid"
+  read: '2026-12-11'

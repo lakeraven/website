@@ -62,3 +62,9 @@ history:
     to: C
     change: "We changed how we grade re-checks at renewal. The regulation bars checking status again between scheduled renewals; CMS's preamble says states may not reverify at all. A published check at renewal now shows as disputed: it no longer counts as a contradiction, and it does not count as met."
     url: https://dvha.vermont.gov/medicaid-changes/how-to-meet-medicaid-work-requirements
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "From January 1, 2027, through June 30, 2027, Vermonters who do not meet the work requirements will keep their coverage."
+  url: "https://governor.vermont.gov/press-release/governor-phil-scott-announces-vermont-will-participate-federal-hold-harmless-period"
+  read: '2026-12-11'

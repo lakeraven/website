@@ -44,6 +44,14 @@ description: How closely each state's published Medicaid policy follows CMS rule
 {% for c in sc.counts %}{% if c.n > 0 %}<li><strong>{{ c.grade }}</strong>: {{ c.n }} {% if c.n == 1 %}state{% else %}states{% endif %}</li>{% endif %}{% endfor %}
 </ul>
 
+<h2 id="hold-harmless">Hold-harmless period</h2>
+<p>On 13 November 2026, CMS let states pause denials and disenrollments for not meeting the work requirement through 30 June 2027, the &ldquo;hold-harmless&rdquo; period (<a href="https://www.medicaid.gov/federal-policy-guidance/downloads/smd26006.pdf">SMD 26-006</a>). States still have to check who meets the requirement or is exempt during that time. The period changes when coverage can be lost, not who is exempt, so it does not affect any grade. American Indians and Alaska Natives are exempt either way, and the state still has to record that exemption correctly.</p>
+<p>Status as of 11 December 2026. We list a state as confirmed when we have read its own announcement. Others come from <a href="https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/">KFF's tracker</a>, or from a news report quoting the state agency, until we find one.</p>
+<ul class="usa-list">
+{% for h in sm.holdHarmless %}<li><strong>{{ h.label }}</strong>: {{ h.n }} {% if h.n == 1 %}state{% else %}states{% endif %}{% if h.stateConfirmed %} ({{ h.stateConfirmed }} confirmed from the state's own announcement){% elif h.n %} (none yet from a state announcement){% endif %}.{% if h.n %} {% for x in h.states %}<a href="{{ ('/aian-medicaid-scorecard/' + x.slug + '/') | url }}">{{ x.name }}</a>{% if not x.confirmed %}&nbsp;({{ x.via }}){% endif %}{% if not loop.last %}, {% endif %}{% endfor %}.{% endif %}</li>
+{% endfor %}</ul>
+<p>That is why our count of states using the period is 30 while KFF's is 31: KFF counts Ohio as using it. Ohio's Medicaid agency said on 10 December that it was still evaluating the option, and we found no announcement, so under our round-down rule we list it as no decision published.</p>
+
 <h2>All states, ranked</h2>
 <p>Ranked by requirements met, then fewest contradicted, then fewest unpublished. Select a column heading to sort by State, Score, Grade, or Impact. See <a href="#rubric">How grades work</a> and <a href="#terms">Terms used</a>.</p>
 {% set im = sc.rubric.impact %}

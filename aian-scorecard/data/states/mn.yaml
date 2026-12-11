@@ -44,3 +44,9 @@ components:
     url: https://mn.gov/dhs/assets/adult-expansion-mailing-ENG_tcm1053-754661.pdf
     read: '2026-11-18'
 history: []
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "Minnesota has opted in to a ‘hold harmless’ period for work requirements."
+  url: "https://mn.gov/dhs/federalchanges/work-requirements/"
+  read: '2026-12-11'

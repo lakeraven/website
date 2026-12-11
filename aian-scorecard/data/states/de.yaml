@@ -50,3 +50,9 @@ components:
     url: https://dhss.delaware.gov/dmma/home/medicaid-engage/
     read: '2026-11-18'
 history: []
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "Protects Medicaid Coverage Through June 2027 Under “Hold Harmless” Option"
+  url: "https://news.delaware.gov/2026/12/02/del-protects-medicaid-coverage-through-june-2027-under-hold-harmless-option/"
+  read: '2026-12-11'

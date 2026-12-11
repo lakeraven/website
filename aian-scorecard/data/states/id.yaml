@@ -57,3 +57,8 @@ history:
     to: "C"
     change: "We now round down when a state's wording is unclear. Idaho's six-month re-evaluations and twice-a-year work checks aren't clearly about American Indian or Alaska Native status or renewal periods, so both now count as not published instead of contradictions."
     url: https://healthandwelfare.idaho.gov/services-programs/medicaid-health/medicaid-expansion
+enforcement:
+  hold_harmless: not_electing
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'

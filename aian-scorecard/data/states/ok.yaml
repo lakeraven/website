@@ -62,3 +62,11 @@ history:
     to: "B"
     change: "We now round down when a state's wording is unclear. The draft rule doesn't commit to accepting proof without documents, so that requirement now counts as not published."
     url: https://oklahoma.gov/content/dam/ok/en/okhca/docs/policy/proposed-changes/2026/9-1-26-blog-postings/APA%20WF%2026-06%20Regulatory%20Text%20draft.pdf
+enforcement:
+  hold_harmless: not_electing
+  source: press
+  publisher: KGOU (StateImpact Oklahoma), 11 December 2026
+  quote: "We're going to be ready on January 1st to implement"
+  url: "https://www.kgou.org/health/2026-12-11/oklahoma-declines-six-month-medicaid-work-requirement-enforcement-grace-period"
+  read: '2026-12-11'
+  note: "OHCA's interim CEO, Aaron Morris, announced at the agency's 10 December board meeting that Oklahoma will not use the hold-harmless period. We have not found an OHCA document saying so."

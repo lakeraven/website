@@ -69,3 +69,9 @@ history:
     to: "B"
     change: "We now round down when a state's wording is unclear. Alaska's FAQ says self-attestation \"may be accepted\", which doesn't commit the state, so proof without documents and out-of-state tribes now count as not published."
     url: https://health.alaska.gov/en/education/hr-1-ak-impacts/hr-1-medicaid-frequently-asked-questions/
+enforcement:
+  hold_harmless: not_announced
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'
+  note: "Alaska has not said whether it will use the hold-harmless period. It has asked CMS for a good-faith waiver to delay the start, and its FAQ still lists 1 January 2027."

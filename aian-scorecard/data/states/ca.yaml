@@ -66,3 +66,10 @@ history:
     to: "C"
     change: "We now round down when a state's wording is unclear. \"We may be able to use information that we already have\" doesn't commit DHCS to checking its records first, so that requirement now counts as not published."
     url: https://www.dhcs.ca.gov/file/medil-i26-25-pdf/
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "DHCS intends to use the “hold harmless” option"
+  url: "https://www.dhcs.ca.gov/news/dhcs-stakeholder-update-november-18-2026/"
+  read: '2026-12-11'
+  note: "California has also asked CMS for a good-faith-effort exemption to start on 1 July 2027. That request is pending."

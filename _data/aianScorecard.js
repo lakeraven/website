@@ -93,6 +93,25 @@ module.exports = function () {
     s.impact = { population: pop[s.state], estimate: rounded, full, part, published: (imp.published || {})[s.state] || null };
   }
 
+  // Hold-harmless (delayed enforcement) status, CMS SMD 26-006. Not graded: it changes when coverage can be
+  // lost for not meeting the work requirement, not who is exempt. Every subject state carries a sourced status.
+  const hhLabels = {
+    electing: "Using the hold-harmless period (no denials or disenrollments for the work requirement through 30 June 2027)",
+    not_electing: "Not using the hold-harmless period (enforcing from its start date)",
+    live: "Already enforcing (started before 2027)",
+    not_announced: "No decision published",
+  };
+  for (const s of states) {
+    if (s.status === "not_subject") continue;
+    const e = s.enforcement;
+    if (!e || !hhLabels[e.hold_harmless]) { problems.push(`${s.state}.enforcement: hold_harmless status missing or unknown`); continue; }
+    if (!e.url || !e.read) problems.push(`${s.state}.enforcement: needs url and read date`);
+    if (!["state", "press", "kff"].includes(e.source)) problems.push(`${s.state}.enforcement: source must be state, press or kff`);
+    if (e.source !== "kff" && !e.quote) problems.push(`${s.state}.enforcement: a ${e.source} source needs a quote`);
+    if (e.source === "press" && !e.publisher) problems.push(`${s.state}.enforcement: a press source needs a publisher`);
+    e.label = hhLabels[e.hold_harmless];
+  }
+
   if (problems.length) throw new Error("AI/AN scorecard evidence is missing sources:\n" + problems.join("\n"));
 
   const order = ["A", "B", "C", "D", "F", "Not graded", "Not subject"];
@@ -111,6 +130,12 @@ module.exports = function () {
     median,
     anyContradiction: subject.filter((s) => s.contradicts > 0).length,
     anyDisputed: subject.filter((s) => s.disputed > 0).length,
+    holdHarmless: Object.keys(hhLabels).map((k) => {
+      const list = states.filter((s) => s.enforcement && s.enforcement.hold_harmless === k);
+      return { status: k, label: hhLabels[k], n: list.length, stateConfirmed: list.filter((s) => s.enforcement.source === "state").length,
+        states: list.map((s) => ({ name: s.name, slug: s.slug, confirmed: s.enforcement.source === "state", via: s.enforcement.source === "press" ? "news report" : "KFF" })),
+        fromKff: list.filter((s) => s.enforcement.source === "kff").length };
+    }),
     tribalChannel: subject.filter((s) => s.bestPractices.some((b) => b.id === "tribal_or_clinic_channel" && b.mark === "meets")).length,
   };
   // Roster order: by score (most met, then fewest contradicted, then fewest silent), then name.

@@ -59,3 +59,8 @@ history:
     to: B
     change: Arizona's member site says American Indian and Alaska Native members are exempt automatically when AHCCCS already has the information, and keep 12-month renewals. Check own data first and 12-month renewals now meet.
     url: https://keepmyahcccs.com/
+enforcement:
+  hold_harmless: electing
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'
