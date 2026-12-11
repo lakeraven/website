@@ -62,3 +62,9 @@ components:
     url: https://hfs.illinois.gov/medicalclients/medicaidguide/changes.html
     read: '2026-11-18'
 history: []
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "HFS is opting into the hold-harmless period"
+  url: "https://gov.illinois.gov/news/press-release.33201.html"
+  read: '2026-12-11'

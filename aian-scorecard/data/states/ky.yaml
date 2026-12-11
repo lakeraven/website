@@ -59,3 +59,8 @@ history:
     to: "F"
     change: "We now round down when a state's wording is unclear. The advice to gather documents is general, not a rule for American Indians and Alaska Natives, so proof without documents now counts as not published instead of a contradiction."
     url: https://khbe.ky.gov/Enrollment/Pages/MedicaidChanges.aspx
+enforcement:
+  hold_harmless: electing
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'

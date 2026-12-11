@@ -29,6 +29,11 @@ eleventyComputed:
 {% else %}
 <p class="font-sans-lg">Grade: <strong>{{ s.grade }}</strong>. Meets {{ s.met }} of {{ aianScorecard.rubric.requirements.length }} requirements, contradicts {{ s.contradicts }}, {% if s.disputed %}is disputed on {{ s.disputed }}, {% endif %}and has not published policy on {{ s.unpublished }}.</p>
 <p>Evidence last checked {{ s.checked }}.{% if s.start %} Work requirement start date: {{ s.start }}.{% endif %}</p>
+{% if s.enforcement %}{% set e = s.enforcement %}
+<p><strong>Hold-harmless period:</strong> {{ e.label }}.{% if e.note %} {{ e.note }}{% endif %}
+{% if e.source == 'state' %}The state says: &ldquo;{{ e.quote }}&rdquo; <a href="{{ e.url }}">Source</a>, read {{ e.read }}.{% else %}Source: <a href="{{ e.url }}">KFF work requirements tracker</a>, read {{ e.read }}. We have not yet found the state's own announcement.{% endif %}
+This period does not change who is exempt or this grade. <a href="{{ '/aian-medicaid-scorecard/#hold-harmless' | url }}">All states</a>.</p>
+{% endif %}
 
 {% if s.improvements.length %}
 <section class="aian-raise" aria-labelledby="raise">

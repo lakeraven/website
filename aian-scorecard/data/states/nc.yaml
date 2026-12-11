@@ -64,3 +64,9 @@ history:
     to: C
     change: The two contradictions rested on general sentences that apply to every exemption category ("Collect any papers ... or other proof", "You may have to provide documents"). Federal rules allow a state to ask for documents; they bar skipping the state's own records and denying someone only because documents don't exist, and North Carolina's page says neither. Check own data first and proof without documents are now not published. North Carolina meets 5 of 10 with no contradictions, which is a C.
     url: https://medicaid.ncdhhs.gov/beneficiaries/impact-hr-1-and-federal-changes-medicaid/work-and-community-engagement-requirement
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "North Carolina is opting into a six-month grace period for new federal Medicaid expansion work rules."
+  url: "https://www.ncdhhs.gov/news/press-releases/2026/11/25/north-carolina-opts-federal-six-month-hold-harmless-grace-period-new-medicaid-expansion-work"
+  read: '2026-12-11'

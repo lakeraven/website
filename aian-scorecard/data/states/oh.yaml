@@ -70,3 +70,9 @@ history:
     to: D
     change: "We changed how we grade re-checks at renewal. The regulation bars checking status again between scheduled renewals; CMS's preamble says states may not reverify at all. A published check at renewal now shows as disputed: it no longer counts as a contradiction, and it does not count as met."
     url: https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Families%2C%20Individuals/Programs/Community/Group_VIII_Partner_Packet_08132026.pdf
+enforcement:
+  hold_harmless: not_announced
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'
+  note: "KFF's 11 December map lists Ohio as electing, but on 10 December the Ohio Department of Medicaid said it was still evaluating the guidance, and we found no Ohio announcement. Under our round-down rule we count it as no decision published."

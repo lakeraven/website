@@ -56,3 +56,9 @@ history:
     to: "C"
     change: "We now round down when a state's wording is unclear. The FAQ only implies the state checks its own information first, so that requirement now counts as not published."
     url: https://hcpf.colorado.gov/work-requirements-faqs
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "Colorado is grateful to take the ‘hold harmless’ option so that we can prevent members from losing coverage due to the new federal work requirements for the first six months of 2027"
+  url: "https://hcpf.colorado.gov/press-release/colorado-to-submit-request-to-cms"
+  read: '2026-12-11'

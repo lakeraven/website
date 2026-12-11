@@ -62,3 +62,9 @@ components:
     url: https://www.nj.gov/humanservices/dmahs/obbba/work-requirements/
     read: '2026-11-18'
 history: []
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "New Jersey will take advantage of a new CMS option that gives states an additional grace period before ending or denying NJ FamilyCare coverage for not meeting the new requirements."
+  url: "https://www.nj.gov/humanservices/news/pressreleases/2026/approved/20261207.shtml"
+  read: '2026-12-11'

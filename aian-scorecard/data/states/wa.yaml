@@ -62,3 +62,9 @@ history:
     to: B
     change: Washington's April 2026 FAQ says a request for information letter goes out only when an exemption cannot be verified through data sources. We credit the same sequence in other states, such as Colorado, so check own data first now meets. Washington meets 7 of 10; the grade stays B because an A needs all 10.
     url: https://www.hca.wa.gov/assets/program/hr1-frequently-asked-questions.pdf
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "individuals enrolled in Apple Health for Adults will not lose coverage or be denied coverage through June 30, 2027, for failing to meet new work reporting requirements."
+  url: "https://www.hca.wa.gov/about-hca/news/announcements/washington-state-delay-enforcement-new-medicaid-work-requirements-through-june-30-2027"
+  read: '2026-12-11'

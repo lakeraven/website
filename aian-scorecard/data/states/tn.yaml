@@ -32,3 +32,8 @@ history: []
 checked: '2026-11-18'
 start: '2027 (TennCare notices page: ''Beginning in 2027'')'
 unverified: false
+enforcement:
+  hold_harmless: not_electing
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'

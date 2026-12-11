@@ -61,3 +61,9 @@ history:
     to: B
     change: "We changed how we grade re-checks at renewal. The regulation bars checking status again between scheduled renewals; CMS's preamble says states may not reverify at all. A published check at renewal now shows as disputed: it no longer counts as a contradiction, and it does not count as met."
     url: https://dphhs.mt.gov/medicaidchanges/VerificationMatrix
+enforcement:
+  hold_harmless: live
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'
+  note: "Montana's work requirement has been live since 1 July 2026, so the hold-harmless period does not apply."

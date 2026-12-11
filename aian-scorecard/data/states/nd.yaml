@@ -47,3 +47,8 @@ components:
     url: https://hhs.nd.gov/stayenrolled
     read: '2026-11-18'
 history: []
+enforcement:
+  hold_harmless: not_electing
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'

@@ -66,3 +66,9 @@ components:
     url: https://www.dhs.wisconsin.gov/medicaid/work.htm
     read: '2026-11-18'
 history: []
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "no one will be denied or disenrolled for not meeting it during the hold harmless period."
+  url: "https://content.govdelivery.com/accounts/WIGOV/bulletins/43495eb"
+  read: '2026-12-11'

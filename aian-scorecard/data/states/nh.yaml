@@ -29,3 +29,10 @@ components:
   twelve_month_renewal:
     mark: unpublished
 history: []
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "DHHS has received approval from the NH Legislature’s Health and Human Services (HHS) Oversight Committee to seek federal approval for a hold harmless period through June 30, 2027."
+  url: "https://www.dhhs.nh.gov/news-and-media/nh-dhhs-statement-federal-hold-harmless-period-medicaid-work-requirements"
+  read: '2026-12-11'
+  note: "New Hampshire's legislative oversight committee approved the request; it takes effect only if CMS approves."

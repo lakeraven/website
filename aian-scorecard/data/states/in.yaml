@@ -62,3 +62,8 @@ history:
     to: "F"
     change: "We now round down when a state's wording is unclear. The three-month checks are of work hours, not clearly of American Indian or Alaska Native status, so re-checks now count as not published instead of a contradiction."
     url: https://www.in.gov/fssa/hip/hip-work-requirements/info-for-hip-members
+enforcement:
+  hold_harmless: not_electing
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'

@@ -47,3 +47,9 @@ components:
   twelve_month_renewal:
     mark: unpublished
 history: []
+enforcement:
+  hold_harmless: not_electing
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'
+  note: "Arkansas's work requirement began with a soft launch on 1 July 2026, with enforcement from 1 January 2027."

@@ -41,3 +41,9 @@ components:
   twelve_month_renewal:
     mark: unpublished
 history: []
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "By opting into the federal hold harmless period, New York is giving itself time to implement these requirements while protecting patients from unnecessary coverage losses."
+  url: "https://www.governor.ny.gov/news/governor-hochul-takes-actions-protect-medicaid-coverage-nearly-2-million-new-yorkers"
+  read: '2026-12-11'

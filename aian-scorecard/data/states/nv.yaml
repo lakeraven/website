@@ -46,3 +46,8 @@ components:
     read: '2026-11-18'
     secondary: true
 history: []
+enforcement:
+  hold_harmless: electing
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'

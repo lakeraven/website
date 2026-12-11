@@ -53,3 +53,8 @@ history:
     to: "C"
     change: "We now round down when a state's wording is unclear. \"Most adults\" renew every six months doesn't clearly include American Indians and Alaska Natives, so 12-month renewals now count as not published instead of a contradiction."
     url: https://dhcf.dc.gov/page/federal-changes-medicaid
+enforcement:
+  hold_harmless: electing
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'

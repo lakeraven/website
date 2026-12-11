@@ -50,3 +50,9 @@ components:
     url: https://health.maryland.gov/mmcp/Documents/2611_MMA_HR1Impact.pdf
     read: '2026-11-18'
 history: []
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "adults enrolled in Maryland Medicaid will not lose coverage or be denied coverage through June 30, 2027, for failing to meet new work reporting requirements."
+  url: "https://health.maryland.gov/newsroom/Pages/Maryland%20to%20delay%20enforcement%20of%20new%20Medicaid%20work%20requirements%20through%20June%2030%2C%202027%2C%20helping%20Marylanders%20maintain%20coverage.aspx"
+  read: '2026-12-11'

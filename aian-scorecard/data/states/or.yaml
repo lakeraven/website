@@ -62,3 +62,9 @@ components:
     url: https://www.oregon.gov/oha/HSD/OHP/Pages/Federal-Changes.aspx
     read: '2026-11-18'
 history: []
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "Oregon Health Plan (OHP/Medicaid) members will not lose or be denied coverage through June 30, 2027, for failing to meet new federal Medicaid work or activity rules."
+  url: "https://www.oregon.gov/oha/ERD/Pages/OHA-to-delay-enforcement-of-new-federal-Medicaid-work-rules-to-keep-people-in-Oregon-insured-11.23.2026.aspx"
+  read: '2026-12-11'

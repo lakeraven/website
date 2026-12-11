@@ -62,3 +62,9 @@ history:
     to: "B"
     change: "We now round down when a state's wording is unclear. The draft rule doesn't commit to accepting proof without documents, so that requirement now counts as not published."
     url: https://oklahoma.gov/content/dam/ok/en/okhca/docs/policy/proposed-changes/2026/9-1-26-blog-postings/APA%20WF%2026-06%20Regulatory%20Text%20draft.pdf
+enforcement:
+  hold_harmless: not_electing
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'
+  note: "KGOU reported on 11 December that OHCA's interim CEO told its 10 December board meeting the agency will implement on 1 January 2027 without the hold-harmless period. We found no OHCA document saying so."

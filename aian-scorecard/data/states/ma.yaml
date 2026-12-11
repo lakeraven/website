@@ -53,3 +53,9 @@ components:
     url: https://www.mass.gov/info-details/more-frequent-renewals-for-masshealth-members
     read: '2026-11-18'
 history: []
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "Massachusetts’ participation will protect otherwise eligible MassHealth members from losing coverage for this reason from January 1 through June 30, 2027."
+  url: "https://www.mass.gov/news/masshealth-announces-six-month-grace-period-for-compliance-with-federal-work-and-education-requirements"
+  read: '2026-12-11'

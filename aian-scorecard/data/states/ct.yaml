@@ -56,3 +56,9 @@ components:
     url: https://portal.ct.gov/dss/all-programs/dss-benefits-and-hr1/hr1-for-members/hr-for-members-faq
     read: '2026-11-18'
 history: []
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "from January 1, 2027, through June 30, 2027, HUSKY D Medicaid members who are otherwise eligible for coverage will not lose coverage solely because they do not meet the work requirements."
+  url: "https://portal.ct.gov/governor/news/press-releases/2026/11-2026/governor-lamont-and-commissioner-barton-reeves-announce-ct-will-participate-in-hold-harmless-period"
+  read: '2026-12-11'

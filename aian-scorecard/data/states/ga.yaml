@@ -60,3 +60,8 @@ history:
     to: "Not graded"
     change: "We now round down when a state's wording is unclear. Neither the re-check sentence nor the renewal sentence is clearly about American Indian or Alaska Native status, so both now count as not published. With eight requirements unpublished, Georgia is not graded."
     url: https://pathways.georgia.gov/node/1646
+enforcement:
+  hold_harmless: electing
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'
