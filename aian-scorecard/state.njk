@@ -31,7 +31,7 @@ eleventyComputed:
 <p>Evidence last checked {{ s.checked }}.{% if s.start %} Work requirement start date: {{ s.start }}.{% endif %}</p>
 {% if s.enforcement %}{% set e = s.enforcement %}
 <p><strong>Hold-harmless period:</strong> {{ e.label }}.{% if e.note %} {{ e.note }}{% endif %}
-{% if e.source == 'state' %}The state says: &ldquo;{{ e.quote }}&rdquo; <a href="{{ e.url }}">Source</a>, read {{ e.read }}.{% else %}Source: <a href="{{ e.url }}">KFF work requirements tracker</a>, read {{ e.read }}. We have not yet found the state's own announcement.{% endif %}
+{% if e.source == 'state' %}The state says: &ldquo;{{ e.quote }}&rdquo; <a href="{{ e.url }}">Source</a>, read {{ e.read }}.{% elif e.source == 'press' %}Reported by {{ e.publisher }}: &ldquo;{{ e.quote }}&rdquo; <a href="{{ e.url }}">Source</a>, read {{ e.read }}.{% else %}Source: <a href="{{ e.url }}">KFF work requirements tracker</a>, read {{ e.read }}. We have not yet found the state's own announcement.{% endif %}
 This period does not change who is exempt or this grade. <a href="{{ '/aian-medicaid-scorecard/#hold-harmless' | url }}">All states</a>.</p>
 {% endif %}
 

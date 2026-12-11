@@ -106,7 +106,9 @@ module.exports = function () {
     const e = s.enforcement;
     if (!e || !hhLabels[e.hold_harmless]) { problems.push(`${s.state}.enforcement: hold_harmless status missing or unknown`); continue; }
     if (!e.url || !e.read) problems.push(`${s.state}.enforcement: needs url and read date`);
-    if (e.source === "state" && !e.quote) problems.push(`${s.state}.enforcement: a state source needs a quote`);
+    if (!["state", "press", "kff"].includes(e.source)) problems.push(`${s.state}.enforcement: source must be state, press or kff`);
+    if (e.source !== "kff" && !e.quote) problems.push(`${s.state}.enforcement: a ${e.source} source needs a quote`);
+    if (e.source === "press" && !e.publisher) problems.push(`${s.state}.enforcement: a press source needs a publisher`);
     e.label = hhLabels[e.hold_harmless];
   }
 
@@ -131,7 +133,8 @@ module.exports = function () {
     holdHarmless: Object.keys(hhLabels).map((k) => {
       const list = states.filter((s) => s.enforcement && s.enforcement.hold_harmless === k);
       return { status: k, label: hhLabels[k], n: list.length, stateConfirmed: list.filter((s) => s.enforcement.source === "state").length,
-        states: list.map((s) => ({ name: s.name, slug: s.slug, confirmed: s.enforcement.source === "state" })) };
+        states: list.map((s) => ({ name: s.name, slug: s.slug, confirmed: s.enforcement.source === "state", via: s.enforcement.source === "press" ? "news report" : "KFF" })),
+        fromKff: list.filter((s) => s.enforcement.source === "kff").length };
     }),
     tribalChannel: subject.filter((s) => s.bestPractices.some((b) => b.id === "tribal_or_clinic_channel" && b.mark === "meets")).length,
   };
