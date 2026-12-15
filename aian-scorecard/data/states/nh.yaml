@@ -1,0 +1,38 @@
+# Evidence re-verified 2026-11-18 against primary sources.
+state: NH
+name: New Hampshire
+checked: '2026-11-18'
+start: 2027-01-01 (first redetermination in 2027, per NHPR)
+unverified: false
+under_review: false
+components:
+  out_of_state:
+    mark: unpublished
+  tribal_members:
+    mark: unpublished
+  urban_and_descendants:
+    mark: unpublished
+  alaska_natives:
+    mark: unpublished
+  ihs_eligible:
+    mark: unpublished
+  california_indians:
+    mark: unpublished
+  data_first:
+    mark: unpublished
+  non_document_proof:
+    mark: unpublished
+  tribal_or_clinic_channel:
+    mark: unpublished
+  status_not_rechecked:
+    mark: unpublished
+  twelve_month_renewal:
+    mark: unpublished
+history: []
+enforcement:
+  hold_harmless: electing
+  source: state
+  quote: "DHHS has received approval from the NH Legislature’s Health and Human Services (HHS) Oversight Committee to seek federal approval for a hold harmless period through June 30, 2027."
+  url: "https://www.dhhs.nh.gov/news-and-media/nh-dhhs-statement-federal-hold-harmless-period-medicaid-work-requirements"
+  read: '2026-12-11'
+  note: "New Hampshire's legislative oversight committee approved the request; it takes effect only if CMS approves."

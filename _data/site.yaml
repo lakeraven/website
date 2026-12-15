@@ -17,18 +17,18 @@ ga:
 primary_navigation:
   - name: Home
     url: /
-#  - name: Blog
-#    url: /blog/
   - name: About
     url: /about/
   - name: Services
     url: /services/
-  - name: PRC
-    url: /prc/
+  - name: Corvid
+    url: /corvid/
   - name: Modernization
     url: /modernization/
   - name: Work with Us
     url: /work-with-us/
+  - name: Blog
+    url: /blog/
   - name: Contact
     url: /contact/
 #  - name: Document with sidenav

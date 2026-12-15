@@ -8,13 +8,13 @@ sidenav: false
 
 # Purchased/Referred Care (PRC) Software for Tribes
 
-<p class="usa-intro">Corvid runs tribal PRC from referral to payment, alongside the EHR you already use.</p>
+<p class="usa-intro">Corvid runs tribal PRC from referral to authorization, alongside the EHR you already use.</p>
 
 <p><span class="usa-tag">Early access</span></p>
 
-Purchased/Referred Care (PRC), formerly Contract Health Services (CHS), pays for care that tribal and IHS clinics can't provide themselves. PRC staff check eligibility, rank requests by medical priority, commit funds from a fixed annual budget, and make sure outside providers are paid no more than Medicare-Like Rates. Too much of that work still happens on paper and spreadsheets.
+Purchased/Referred Care (PRC), formerly Contract Health Services (CHS), pays for care that tribal and IHS clinics can't provide themselves. PRC staff check eligibility, rank requests by medical priority, commit funds from a fixed annual budget, and make sure outside providers are paid no more than Medicare-Like Rates.
 
-Corvid is Lakeraven's referral management software, with PRC rules built in. It's open source and in early access.
+[Corvid](/corvid/) is Lakeraven's referral and authorization software, with PRC rules built in.
 
 ---
 
@@ -42,13 +42,13 @@ Corvid is Lakeraven's referral management software, with PRC rules built in. It'
 
 ## Built to fit your program
 
-- **Works with your EHR.** Corvid connects to any EHR through FHIR R4. You don't have to change EHRs to use it.
+- **Works alongside your EHR.** Corvid connects through FHIR R4, the standard interface for health data, so you don't have to change EHRs to use it.
 - **No patient charts stored.** Clinical and identifying data stays in your systems. Corvid holds the PRC workflow, not the chart.
-- **Open source.** The code is public, so your program isn't locked in to one vendor.
+- **Open source.** The [code is public](https://github.com/lakeraven/corvid), so your program isn't locked in to one vendor.
 - **Sold on its own.** Corvid doesn't require any other Lakeraven product.
 
 ---
 
 ## Talk with us
 
-If you run a PRC program, whether IHS-operated, Title I, or Title V, we'd like to hear how you work today. [Contact us](/contact/) to see Corvid or join early access.
+If you run a PRC program, whether IHS-operated, Title I, or Title V, we'd like to hear how you work today. [Contact us](/contact/) to see Corvid.

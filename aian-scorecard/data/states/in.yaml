@@ -1,0 +1,69 @@
+# Evidence re-verified 2026-11-18 against primary sources.
+state: IN
+name: Indiana
+checked: '2026-11-18'
+start: '2027-01-01'
+unverified: false
+under_review: false
+components:
+  out_of_state:
+    mark: unpublished
+  tribal_members:
+    mark: meets
+    quote: Are a member of a federally recognized Tribe.
+    url: https://www.in.gov/fssa/hip/hip-work-requirements/
+    read: '2026-11-18'
+  urban_and_descendants:
+    mark: contradicts
+    quote: Are a member of a federally recognized Tribe.
+    url: https://www.in.gov/fssa/hip/hip-work-requirements/
+    read: '2026-11-18'
+  alaska_natives:
+    mark: unpublished
+    quote: Are a member of a federally recognized Tribe.
+    url: https://www.in.gov/fssa/hip/hip-work-requirements/
+    read: '2026-11-18'
+  ihs_eligible:
+    mark: contradicts
+    quote: Are a member of a federally recognized Tribe.
+    url: https://www.in.gov/fssa/hip/hip-work-requirements/
+    read: '2026-11-18'
+  california_indians:
+    mark: contradicts
+    quote: Are a member of a federally recognized Tribe.
+    url: https://www.in.gov/fssa/hip/hip-work-requirements/
+    read: '2026-11-18'
+  data_first:
+    mark: meets
+    quote: First, we use information we already have.
+    url: https://www.in.gov/fssa/hip/files/HWREligibilityNoticesEng.pdf
+    read: '2026-11-18'
+  non_document_proof:
+    mark: unpublished
+    quote: If they can't confirm your hours or exemption, they'll send you a notice asking for proof.
+    url: https://www.in.gov/fssa/hip/hip-work-requirements/info-for-hip-members
+    read: '2026-11-18'
+  tribal_or_clinic_channel:
+    mark: unpublished
+  status_not_rechecked:
+    mark: unpublished
+    quote: The state checks every three months.
+    url: https://www.in.gov/fssa/hip/hip-work-requirements/info-for-hip-members
+    read: '2026-11-18'
+    follow_up: "The three-month checks are of work hours. Indiana doesn't clearly say American Indian or Alaska Native status is checked again, so under our round-down rule this isn't a contradiction. We count this as not published."
+  twelve_month_renewal:
+    mark: contradicts
+    quote: You renew HIP every six months, and the state checks your hours every three months.
+    url: https://www.in.gov/fssa/hip/hip-work-requirements/info-for-hip-members
+    read: '2026-11-18'
+history:
+  - date: '2026-11-20'
+    from: "F"
+    to: "F"
+    change: "We now round down when a state's wording is unclear. The three-month checks are of work hours, not clearly of American Indian or Alaska Native status, so re-checks now count as not published instead of a contradiction."
+    url: https://www.in.gov/fssa/hip/hip-work-requirements/info-for-hip-members
+enforcement:
+  hold_harmless: not_electing
+  source: kff
+  url: "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+  read: '2026-12-11'
