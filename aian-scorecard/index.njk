@@ -17,6 +17,7 @@ description: How closely each state's published Medicaid policy follows CMS rule
 {% set rq = sc.rubric.requirements | selectattr("interpretation") | first %}
 <div class="usa-alert usa-alert--info usa-alert--slim aian-cms-conflict"><div class="usa-alert__body"><p class="usa-alert__text"><strong>A conflict in CMS's own rules.</strong> {{ rq.interpretation }} Sources: {% for x in rq.interpretation_sources %}<a href="{{ x.url }}">{{ x.label }}</a>{% if not loop.last %}; {% endif %}{% endfor %}.</p></div></div>
 <p class="usa-intro aian-headline">Only <strong>{{ sm.allMet }} of {{ sm.subject }}</strong> states meet all {{ sm.total }} requirements in their published policy. The median state meets <strong>{{ sm.median }}</strong>, and <strong>{{ sm.anyContradiction }}</strong> publish policy that contradicts at least one.</p>
+<p class="aian-disclaimer">These grades measure what states have published, not what their eligibility systems do. For the system side, including a free, open test suite, see <a href="{{ '/blog/aian-exemption-eligibility-systems/' | url }}">our post on how eligibility systems handle the exemption</a>.</p>
 
 <p>Federal law exempts American Indians and Alaska Natives from Medicaid's new work requirement and keeps their renewals at 12 months. This scorecard grades how closely each state's <strong>published</strong> policy follows the CMS rules that carry out those protections. It measures what states have written down, not what happens at every eligibility office.</p>
 

@@ -165,7 +165,7 @@ States, tribes and Indian health programs can send new evidence from any state's
 
 Stating the rule correctly is only the first step. A grade measures what a state has published, not what its eligibility system does. The exemption protects people only if the system applies it: it checks the state's own data first, doesn't re-check a person's status before the next renewal, keeps renewals at 12 months,<sup class="fn-ref"><a href="#ref-6" aria-label="Reference 6">6</a>,<a href="#ref-13" aria-label="Reference 13">13</a></sup> and records a failed data match as "unknown," not "no." That next step applies to every state, including the two that earn an A.
 
-**Coming soon:** a companion post, *Getting the AI/AN exemption right in Medicaid eligibility systems*, on how to build these rules into a state's eligibility system, and a set of test scenarios that states and vendors can run against their own systems.
+**Next:** our companion post, [The application asks about race and tribal membership. The exemption is wider than both.](/blog/aian-exemption-eligibility-systems/), tests an open-source eligibility engine against 26 scenarios built from these rules and links the free test suite that states and vendors can run against their own systems.
 
 *Lakeraven builds software for Indian health care providers.*
 
