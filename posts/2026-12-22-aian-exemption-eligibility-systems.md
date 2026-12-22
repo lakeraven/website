@@ -45,11 +45,11 @@ Following the question upstream ends at the clinic. For many people the answer a
 
 We have tested only OSCER, and we can't say how any other system behaves. In the public documentation we reviewed, we found no state eligibility system that receives tribal enrollment or Indian health eligibility data. The suite is how to find out, privately. Because OSCER is open, what it does and doesn't receive can be seen and improved in public, and an improvement made there is available to any state that adopts it.
 
-**What a state can do now, with no new data source.** Carry the AI/AN cost-sharing flag it already keeps into the work-requirement step; ask questions that cover all four routes, not only race or enrollment; never deny the exemption only because documents don't exist; and keep an exemption until the next scheduled renewal unless the state learns something changed. For a state that takes the hold-harmless period, those months are the time to close the gaps a first run of the suite names.
+**What a state can do now, with no new data source.** None of these steps needs a new data-sharing agreement with a tribe or the Indian Health Service. Carry the AI/AN cost-sharing flag it already keeps into the work-requirement step; ask questions that cover all four routes, not only race or enrollment; never deny the exemption only because documents don't exist; and keep an exemption until the next scheduled renewal unless the state learns something changed. For a state that takes the hold-harmless period, those months are the time to close the gaps a first run of the suite names.
 
 ## Technical details for implementers
 
-This section is for the engineers who build and configure eligibility systems. Everything here can be checked against the public [suite](https://github.com/lakeraven/aian-exemption-tests) and its [OSCER adapter notes](https://github.com/lakeraven/aian-exemption-tests/blob/main/adapters/oscer/README.md).
+This section is for the engineers who build and configure eligibility systems. Everything here can be checked against the public [suite](https://github.com/lakeraven/aian-exemption-tests) and its [OSCER adapter notes](https://github.com/lakeraven/aian-exemption-tests/blob/main/adapters/oscer/README.md). If you build or configure an eligibility platform, we invite you to run your system's own intake payloads (API or batch file) against the suite and see which of these facts it can and can't accept.
 
 ### The criteria, as tests
 
@@ -261,7 +261,7 @@ We will also keep contributing to OSCER through Nava's own process, and would we
 
 **For federal partners.** The suite and its plain-language criteria are free for CMS, the Indian Health Service and tribal advisers to run, check and correct. Where our reading differs from CMS's, tell us and we will publish the change. We are also planning a public-domain, machine-readable version of the federal definition, so every state and vendor can start from the same reading. The piece no state can build alone is the answer at the source, and that is built with tribes and Indian health programs, on their terms. We would welcome the chance to show the work to CMS and to the tribes it consults.
 
-If you run a state eligibility system, build or operate one, or run a tribal or urban Indian health program, we'd like to hear what your system does with these 26 people. [Get in touch](/contact/).
+If you run a state eligibility system, build or operate one, or run a tribal or urban Indian health program, we'd like to hear what your system does with these 26 people. Two low-friction ways to start: we can run the suite once against a test environment you control and send you only the list of facts your system can't yet accept, or we can review your verification-plan language against the four routes. [Get in touch](/contact/).
 
 *Lakeraven builds software for Indian health care providers.*
 
