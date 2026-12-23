@@ -1,7 +1,7 @@
 # Evidence re-verified 2026-11-18 against primary sources.
 state: DC
 name: DC
-checked: '2026-11-18'
+checked: '2026-12-23'
 start: '2027-01-01'
 unverified: false
 under_review: false
@@ -15,9 +15,10 @@ components:
     read: '2026-11-18'
   urban_and_descendants:
     mark: unpublished
-    quote: American Indians and Alaskan Natives who are eligible to receive services via the Indian Health Service
-    url: https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/publication/attachments/February%20FY26%20MCAC%20Presentation.pdf
-    read: '2026-11-18'
+    quote: Are you an American Indian, Urban Indian, or California Indian?
+    url: https://workrequirements.dc.gov/
+    read: '2026-12-23'
+    follow_up: "DC's screener names Urban Indians and says a Yes means you are exempt. But the Medicaid work requirements page on the same site describes the exemption only as \"You belong to a tribe that is recognized by the government,\" and the screener says it is not a formal determination. Under our round-down rule we count urban Indians as not published until DC's policy pages say the same thing as the screener."
   alaska_natives:
     mark: meets
     quote: American Indians and Alaskan Natives who are eligible to receive services via the Indian Health Service
@@ -34,20 +35,36 @@ components:
     url: https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/publication/attachments/February%20FY26%20MCAC%20Presentation.pdf
     read: '2026-11-18'
   data_first:
-    mark: unpublished
+    mark: meets
+    quote: DC Medicaid will first attempt to verify your status automatically using electronic data. If we cannot verify your information, we will mail you two documents
+    url: https://workrequirements.dc.gov/medicaid-work-requirements.html
+    read: '2026-12-23'
   non_document_proof:
     mark: unpublished
+    quote: "For Most Exemptions (Self-Declaration): For categories like pregnancy, caregiving, medically frail or short-term hardships, you generally do not need to mail in physical documents."
+    url: https://workrequirements.dc.gov/medicaid-work-requirements.html
+    read: '2026-12-23'
+    follow_up: "DC lets people self-declare most exemptions, but its list of examples doesn't name American Indians and Alaska Natives (and neither does its list of exemptions that need proof). DC's screener tells AI/AN users only to keep their contact details current and answer renewal notices, without the \"gather documents\" step it gives other exemptions. Neither says plainly that AI/AN status can be shown without documents, so we count this as not published."
   tribal_or_clinic_channel:
     mark: unpublished
   status_not_rechecked:
     mark: unpublished
+    quote: The only exception to this rule is if someone is ≥ 65 years old or Native American. In those cases, the screener jumps straight to the results page since these are permanent exemptions.
+    url: https://thelabprojects.dc.gov/work-requirements-screener
+    read: '2026-12-23'
+    follow_up: "The Lab @ DC's design document for the screener calls the AI/AN exemption permanent. That explains how the screener works, not how DHCF checks status between renewals, so we count it as not published until DHCF says so."
   twelve_month_renewal:
     mark: unpublished
     quote: Most adults ages 19 to 64 without children must renew their Medicaid every 6 months instead of once a year.
     url: https://dhcf.dc.gov/page/federal-changes-medicaid
     read: '2026-11-18'
-    follow_up: "\"Most adults\" doesn't clearly include American Indians and Alaska Natives, so under our round-down rule this isn't a contradiction. We count this as not published."
+    follow_up: "\"Most adults\" doesn't clearly include American Indians and Alaska Natives, so under our round-down rule this isn't a contradiction. DC's Medicaid work requirements page (read 2026-12-23) also says \"Medicaid coverage will now be renewed every 6 months\" without a carve-out, but its FAQ again says \"most adults,\" and the screener tells only people who must meet the requirements about six-month renewals. We count this as not published."
 history:
+  - date: '2026-12-23'
+    from: "C"
+    to: "C"
+    change: "DC's Medicaid work requirements page says DC Medicaid will first try to verify status with electronic data before mailing forms, so checking its own data first now counts as met (5 of 10). DC's new screener names Urban Indians, but another page on the same site describes the exemption as tribal membership only, so urban Indians stay not published."
+    url: https://workrequirements.dc.gov/medicaid-work-requirements.html
   - date: '2026-11-20'
     from: "C"
     to: "C"
